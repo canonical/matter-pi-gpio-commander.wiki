@@ -6,7 +6,7 @@ In this guide, we use the following hardware:
 - A Raspberry **Pi** 4B with a 64bit Ubuntu 22.04
 - A 10mm 3v LED
 
-![diagram](https://raw.githubusercontent.com/gist/farshidtz/63ab5fefc317724a5480f744fd060e31/raw/282c9d6915675441620bd07bf9fb894f51cce189/Pi-GPIO4-LED_bb.svg)
+[[figures/Pi-GPIO4-LED.fritzing.svg]]
 
 Since we use a large 3v LED, we can directly connect it to the GPIO. We connect the LED to GPIO 4 (pin 7) and GND (pin 9). Refer [here](https://pinout.xyz/), for the Raspberry Pi pinout.
 
