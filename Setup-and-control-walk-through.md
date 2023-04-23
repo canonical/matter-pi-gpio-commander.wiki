@@ -10,7 +10,7 @@ In this guide, we use the following hardware:
 
 Since we use a large 3v LED, we can directly connect it to the GPIO. We connect the LED to GPIO 4 (pin 7) and GND (pin 9). Refer [here](https://pinout.xyz/), for the Raspberry Pi pinout.
 
-## Setup
+## Installation
 In this section, we'll install a Matter application to turn the Rasperry Pi into a Matter lighting device!
 We will use the [matter-pi-gpio-commander] snap which contains a lighting app built on top of the Matter SDK.
 
@@ -55,7 +55,7 @@ sudo snap logs -n 100 -f matter-pi-gpio-commander
 ```
 Keep it running in a dedicate terminal window which we commission and control the application in the next section.
 
-## Commission
+## Commissioning
 Now that we have our application running, we can go ahead and commission it using a Matter controller.
 
 We will use the [chip-tool] snap which is a CLI controller.
