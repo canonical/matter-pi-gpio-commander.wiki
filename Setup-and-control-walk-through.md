@@ -1,6 +1,6 @@
 This is a simple walk-through to setup the Lighting App and then commission and control it with the [Chip Tool][chip-tool].
 
-# Hardware
+## Hardware
 In this guide, we use the following hardware:
 - A **PC** running Ubuntu 22.04
 - A Raspberry **Pi** 4B with a 64bit Ubuntu 22.04
@@ -10,7 +10,7 @@ In this guide, we use the following hardware:
 
 Since we use a large 3v LED, we can directly connect it to the GPIO. We connect the LED to GPIO 4 (pin 7) and GND (pin 9). Refer [here](https://pinout.xyz/), for the Raspberry Pi pinout.
 
-# Setup the device
+## Setup
 In this section, we'll install a Matter application to turn the Rasperry Pi into a Matter lighting device!
 We will use the [matter-pi-gpio-commander] snap which contains a lighting app built on top of the Matter SDK.
 
@@ -55,7 +55,7 @@ sudo snap logs -n 100 -f matter-pi-gpio-commander
 ```
 Keep it running in a dedicate terminal window which we commission and control the application in the next section.
 
-# Commission the device
+## Commission
 Now that we have our application running, we can go ahead and commission it using a Matter controller.
 
 We will use the [chip-tool] snap which is a CLI controller.
@@ -82,7 +82,7 @@ where:
 
 If this doesn't work, it may be because it has taken too long to reach this step and the device has stopped listenning to commissioning requests. Try restarting it on the Pi with `sudo snap restart matter-pi-gpio-commander`.
 
-## Control the device
+## Control
 There are a few ways to control the device. The `toggle` command is stateless and simplest. 
 ```
 sudo chip-tool onoff toggle 110 1
