@@ -3,7 +3,7 @@ This is a simple walk-through to setup the Lighting App and then commission and 
 ## Hardware
 In this guide, we use the following hardware:
 - A **PC** running Ubuntu 22.04
-- A Raspberry **Pi** 4B with Ubuntu Server 22.04 (64-bit)
+- A Raspberry **Pi** 4B with Ubuntu Server 22.04 (64-bit) - but it also works on Ubuntu Core 22
 - A 10mm 3v LED
 
 [[figures/Pi-GPIO4-LED.fritzing.svg]]
@@ -43,6 +43,7 @@ Before we start the application, we'd also grant it access to register itself vi
 ```bash
 sudo snap connect matter-pi-gpio-commander:avahi-control
 ```
+The above command assumes that the `avahi-control` interface is provided by the system, but this isn't always the case, especially not on Ubuntu Core. Refer [here](https://github.com/canonical/matter-pi-gpio-commander/blob/main/README.md#dns-sd) for details.
 
 Now, let's start the application service:
 ```bash
