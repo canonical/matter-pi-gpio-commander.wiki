@@ -3,7 +3,7 @@ This is a simple walk-through to setup the Lighting App and then commission and 
 ## Hardware
 In this guide, we use the following hardware:
 - A **PC** running Ubuntu 22.04
-- A Raspberry **Pi** 4B with a 64bit Ubuntu 22.04
+- A Raspberry **Pi** 4B with Ubuntu Server 22.04 (64-bit)
 - A 10mm 3v LED
 
 [[figures/Pi-GPIO4-LED.fritzing.svg]]
