@@ -33,7 +33,7 @@ sudo snap connect matter-pi-gpio-commander:gpio-memory-control
 ```
 
 The application is almost ready to start and join a Matter network.
-But before doing so, it is better to test locally to see if we can control the GPIO via the app:
+But before doing so, it is better to test it locally to see if we can control the GPIO via the app:
 ```bash
 sudo matter-pi-gpio-commander.test-blink
 ```
@@ -54,19 +54,19 @@ You can monitor the logs with:
 ```bash
 sudo snap logs -n 100 -f matter-pi-gpio-commander
 ```
-Keep it running in a dedicate terminal window which we commission and control the application in the next section.
+Keep it running in a dedicate terminal window. We will commission and control the application in the next section.
 
 ## Commissioning
 Now that we have our application running, we can go ahead and commission it using a Matter controller.
 
-We will use the [chip-tool] snap which is a CLI controller.
+We will use the [chip-tool] snap which is a CLI Matter controller.
 
 Install the controller on the PC:
 ```bash
 sudo snap install chip-tool --beta
 ```
 
-Assuming the the Pi and PC are connected to the same network, we should be able to commission the device by discovering its IP address via DNS-SD. This way, we don't have to manually enter the IP address.
+Assuming the Pi and PC are connected to the same network, we should be able to commission the device by discovering its IP address via DNS-SD. This way, we don't have to manually enter the IP address.
 
 First, grant the necessary access to chip-tool to discover services via DNS-SD:
 ```bash
