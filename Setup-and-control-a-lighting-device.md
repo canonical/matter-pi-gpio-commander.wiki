@@ -1,3 +1,7 @@
+For the full blog post, go to https://ubuntu.com/blog/matter-on-ubuntu-getting-started
+
+---
+
 This is a simple walk-through to setup the Lighting App and then commission and control it with the [Chip Tool][chip-tool].
 
 ## Hardware
