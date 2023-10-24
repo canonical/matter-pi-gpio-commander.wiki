@@ -79,7 +79,7 @@ sudo snap connect chip-tool:avahi-observe
 
 We are ready to pair:
 ```bash
-sudo chip-tool pairing onnetwork 104 20202021
+sudo chip-tool pairing onnetwork 110 20202021
 ```
 where:
 - `110` is the node id being assigned to this device
